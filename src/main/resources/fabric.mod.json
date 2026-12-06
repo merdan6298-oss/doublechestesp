@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "doublechestesp",
+  "version": "${version}",
+  "name": "DoubleChestESP",
+  "description": "Highlights double chests and possible bases. J and K toggle.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.doublechestesp.DoubleChestEsp"] },
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "~1.20.4", "java": ">=17", "fabric-api": "*" }
+}
